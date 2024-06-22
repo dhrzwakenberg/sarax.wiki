@@ -6,6 +6,13 @@ Welcome to the Sarax Wiki! Sarax is an open-source software/hardware framework f
 
 The Sarax platform consists of three main components: **SAP** (Saxion Aerial Platform), **SAM** (Saxion Aerial Manipulator), and the **Sarax Software**.
 
+
+***
+
+**IMAGE SHOWING SARAX (SAP, SAM, COMPANION COMPUTER RUNNING SARAX)**
+
+***
+
 ## SAP (Saxion Aerial Platform)
 
 The **SAP** (Saxion Aerial Platform) serves as the foundational hardware frame of Sarax, it's designed with versatility, modularity, manufacturability, and ease of assembly in mind. **SAP** supports a diverse range of UAV configurations, including tricopters, quadcopters, hexacopters, and octocopters. Its scalable design features an adjustable landing gear and arm lengths, enabling applications across various fields, from academic research to operational UAV projects. This Wiki includes manuals with detailed instructions for manufacturing, assembly, and integration of essential components such as motors, flight controllers, and other flight peripherals, ensuring optimal functionality of SAP.
