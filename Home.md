@@ -15,12 +15,12 @@ The Sarax platform consists of three main components: **Sarax MRAV** (Sarax Mult
 
 ## SMRAV (Sarax Multi Rotor Aerial Vehicles)
 
-The **Sarax MRAV** (Sarax Multi Rotor Aerial Vehicles) serves as the foundational hardware frame of Sarax, it's designed with versatility, modularity, manufacturability, and ease of assembly in mind. **Sarax MRAV** supports a diverse range of UAV configurations, including tricopters, quadcopters, hexacopters, and octocopters. Its scalable design features an adjustable landing gear and arm lengths, enabling applications across various fields, from academic research to operational UAV projects. This Wiki includes manuals with detailed instructions for manufacturing, assembly, and integration of essential components such as motors, flight controllers, and other flight peripherals, ensuring optimal functionality of SAP.
+The Sarax MRAV (Sarax Multi Rotor Aerial Vehicles) serves as the foundational hardware frame of Sarax, it's designed with versatility, modularity, manufacturability, and ease of assembly in mind. Sarax MRAV supports a diverse range of UAV configurations, including tricopters, quadcopters, hexacopters, and octocopters. Its scalable design features an adjustable landing gear and arm lengths, enabling applications across various fields, from academic research to operational UAV projects. This Wiki includes manuals with detailed instructions for manufacturing, assembly, and integration of essential components such as motors, flight controllers, and other flight peripherals, ensuring optimal functionality of SAP.
 
 ## Sarax Manipulator
 
-**Sarax Manipulator** is a 2 or 3 degrees of freedom (DOF) aerial manipulator designed to expand the capabilities of the Sarax platform. Mounted onto the SAP frame, SAM enables precise aerial manipulation tasks, enhancing capabilities for research, education, and operational UAV missions. Integrated with the Sarax Software, SAM offers intuitive control and adaptability in diverse operations.
+Sarax Manipulator is a 2 or 3 degrees of freedom (DOF) aerial manipulator designed to expand the capabilities of the Sarax platform. Mounted onto the SAP frame, SAM enables precise aerial manipulation tasks, enhancing capabilities for research, education, and operational UAV missions. Integrated with the Sarax Software, SAM offers intuitive control and adaptability in diverse operations.
 
 ## Sarax Software
 
-The **Sarax Software** serves as the central control and integration platform for controlling both **SAP** and **SAM**. This software provides tools for configuring, Controlling, and monitoring Sarax. 
+The Sarax Software serves as the central control and integration platform for controlling both Sarax MRAV and Sarax Manipulator. This software provides tools for configuring, Controlling, and monitoring Sarax. 
